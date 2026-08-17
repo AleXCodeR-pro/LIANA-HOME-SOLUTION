@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Liana Solution and request a callback for an electric scooter.">
+    <title>Contact Us | Liana Solution</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header" id="siteHeader">
+        <nav class="navbar container">
+            <a href="index.html" class="brand">
+                <span class="brand-mark"><i class="fa-solid fa-bolt"></i></span>
+                <span>Liana <strong>Solution</strong></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="scooters.html" class="nav-link">Scooters</a>
+                <a href="index.html#why-us" class="nav-link">Why Us</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="#callback" class="nav-cta">
+                    Get Callback
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-hero contact-hero">
+            <div class="page-hero-glow"></div>
+
+            <div class="container page-hero-content reveal">
+                <span class="section-tag light">LET'S CONNECT</span>
+                <h1>Let's find your <span>perfect ride.</span></h1>
+                <p>
+                    Have a question, want to compare models or book a callback?
+                    Our team is ready to help.
+                </p>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="callback">
+            <div class="container contact-grid">
+
+                <!-- Contact Info -->
+                <div class="contact-info reveal">
+                    <span class="section-tag">CONTACT US</span>
+                    <h2>We'd love to <span>hear from you.</span></h2>
+
+                    <p>
+                        Fill in your details and our team will get in touch
+                        with you shortly.
+                    </p>
+
+                    <div class="contact-items">
+
+                        <a href="tel:+919876543210" class="contact-item">
+                            <span class="contact-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </span>
+                            <div>
+                                <small>CALL US</small>
+                                <strong>+91 98765 43210</strong>
+                                <span>Mon - Sat, 9 AM - 7 PM</span>
+                            </div>
+                        </a>
+
+                        <a href="mailto:hello@lianasolution.com" class="contact-item">
+                            <span class="contact-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </span>
+                            <div>
+                                <small>EMAIL US</small>
+                                <strong>hello@lianasolution.com</strong>
+                                <span>We'll reply as soon as possible</span>
+                            </div>
+                        </a>
+
+                        <div class="contact-item">
+                            <span class="contact-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </span>
+                            <div>
+                                <small>VISIT US</small>
+                                <strong>Liana Solution</strong>
+                                <span>India</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-note">
+                        <i class="fa-solid fa-bolt"></i>
+                        <div>
+                            <strong>Want a quick recommendation?</strong>
+                            <p>Tell us your daily distance and budget. We'll help you shortlist the right model.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="callback-card reveal">
+                    <div class="form-header">
+                        <span class="form-icon">
+                            <i class="fa-solid fa-headset"></i>
+                        </span>
+                        <div>
+                            <h3>Request a Callback</h3>
+                            <p>We'll contact you shortly.</p>
+                        </div>
+                    </div>
+
+                    <form id="callbackForm" novalidate>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <div class="input-wrap">
+                                    <i class="fa-regular fa-user"></i>
+                                    <input
+                                        type="text"
+                                        id="name"
+                                        name="name"
+                                        placeholder="Enter your name"
+                                        autocomplete="name"
+                                        required
+                                    >
+                                </div>
+                                <small class="error-message" id="nameError"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <input
+                                        type="tel"
+                                        id="phone"
+                                        name="phone"
+                                        placeholder="10-digit mobile number"
+                                        maxlength="10"
+                                        autocomplete="tel"
+                                        required
+                                    >
+                                </div>
+                                <small class="error-message" id="phoneError"></small>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <div class="input-wrap">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="you@example.com"
+                                    autocomplete="email"
+                                    required
+                                >
+                            </div>
+                            <small class="error-message" id="emailError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="scooter">Which scooter are you interested in?</label>
+                            <div class="input-wrap select-wrap">
+                                <i class="fa-solid fa-motorcycle"></i>
+                                <select id="scooter" name="scooter">
+                                    <option value="">Select a scooter</option>
+                                    <option value="Liana Volt X">Liana Volt X</option>
+                                    <option value="Liana Aero S">Liana Aero S</option>
+                                    <option value="Liana Urban E2">Liana Urban E2</option>
+                                    <option value="Liana Max Pro">Liana Max Pro</option>
+                                    <option value="Liana Sprint GT">Liana Sprint GT</option>
+                                    <option value="Liana Neo Prime">Liana Neo Prime</option>
+                                    <option value="Not sure">Not sure yet</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <div class="input-wrap textarea-wrap">
+                                <i class="fa-regular fa-message"></i>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="5"
+                                    maxlength="500"
+                                    placeholder="Tell us about your requirements..."
+                                ></textarea>
+                            </div>
+                            <div class="character-count">
+                                <span id="charCount">0</span>/500
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit" id="submitButton">
+                            <span>Request a Callback</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <p class="form-disclaimer">
+                            By submitting this form, you agree to be contacted by our team regarding your enquiry.
+                        </p>
+
+                        <div class="success-message" id="successMessage">
+                            <span class="success-icon">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            <div>
+                                <strong>Request received!</strong>
+                                <p>Thank you. Our team will contact you shortly.</p>
+                            </div>
+                            <button type="button" id="closeSuccess" aria-label="Close message">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Promise -->
+        <section class="section service-section">
+            <div class="container">
+
+                <div class="section-heading centered reveal">
+                    <span class="section-tag">OUR PROMISE</span>
+                    <h2>Support beyond the <span>showroom.</span></h2>
+                    <p>We're here throughout your electric journey.</p>
+                </div>
+
+                <div class="service-grid">
+
+                    <div class="service-box reveal">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <h3>Personal Assistance</h3>
+                        <p>Get genuine guidance based on your commute, lifestyle and budget.</p>
+                    </div>
+
+                    <div class="service-box reveal">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <h3>Service Support</h3>
+                        <p>We help keep your electric scooter performing at its best.</p>
+                    </div>
+
+                    <div class="service-box reveal">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-battery-half"></i>
+                        </div>
+                        <h3>EV Guidance</h3>
+                        <p>Understand charging, range and ownership before making your decision.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-mark"><i class="fa-solid fa-bolt"></i></span>
+                    <span>Liana <strong>Solution</strong></span>
+                </a>
+
+                <p>
+                    Premium electric mobility for people who want to
+                    move smarter, cleaner and better.
+                </p>
+
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="scooters.html">Our Scooters</a>
+                <a href="index.html#why-us">Why Choose Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Our Scooters</h4>
+                <a href="contact.html?scooter=Liana%20Volt%20X">Volt X</a>
+                <a href="contact.html?scooter=Liana%20Aero%20S">Aero S</a>
+                <a href="contact.html?scooter=Liana%20Max%20Pro">Max Pro</a>
+                <a href="contact.html?scooter=Liana%20Neo%20Prime">Neo Prime</a>
+            </div>
+
+            <div class="footer-column contact-column">
+                <h4>Get In Touch</h4>
+                <a href="tel:+919876543210"><i class="fa-solid fa-phone"></i> +91 98765 43210</a>
+                <a href="mailto:hello@lianasolution.com"><i class="fa-solid fa-envelope"></i> hello@lianasolution.com</a>
+                <span><i class="fa-solid fa-location-dot"></i> India</span>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© 2026 Liana Solution. All rights reserved.</span>
+            <span>Electric mobility for a better tomorrow.</span>
+        </div>
+    </footer>
+
+    <button class="back-top" id="backTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://kit.fontawesome.com/a2e0e6ad9c.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
