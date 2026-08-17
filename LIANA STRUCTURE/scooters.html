@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Liana Solution electric scooters.">
+    <title>Our Scooters | Liana Solution</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header" id="siteHeader">
+        <nav class="navbar container">
+            <a href="index.html" class="brand">
+                <span class="brand-mark"><i class="fa-solid fa-bolt"></i></span>
+                <span>Liana <strong>Solution</strong></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="scooters.html" class="nav-link active">Scooters</a>
+                <a href="index.html#why-us" class="nav-link">Why Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="nav-cta">
+                    Get Callback
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="page-hero-glow"></div>
+            <div class="container page-hero-content reveal">
+                <span class="section-tag light">LIANA SOLUTION COLLECTION</span>
+                <h1>Choose your <span>electric ride.</span></h1>
+                <p>
+                    Explore our range of premium electric scooters built
+                    for different lifestyles, roads and riding needs.
+                </p>
+            </div>
+        </section>
+
+        <section class="section catalogue-section">
+            <div class="container">
+
+                <div class="catalogue-toolbar reveal">
+                    <div>
+                        <span class="section-tag">OUR RANGE</span>
+                        <h2>Find your match.</h2>
+                    </div>
+
+                    <div class="filter-buttons" id="filterButtons">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="city">City</button>
+                        <button class="filter-btn" data-filter="premium">Premium</button>
+                        <button class="filter-btn" data-filter="sport">Sport</button>
+                    </div>
+                </div>
+
+                <div class="catalogue-grid">
+
+                    <article class="catalogue-card reveal" data-category="city">
+                        <div class="catalogue-image">
+                            <span class="scooter-badge">Popular</span>
+                            <img src="https://images.unsplash.com/photo-1558981285-6f0c94958bb6?auto=format&fit=crop&w=1000&q=85" alt="Liana Volt X">
+                        </div>
+
+                        <div class="catalogue-info">
+                            <span class="scooter-category">CITY PERFORMANCE</span>
+                            <h3>Liana Volt X</h3>
+                            <p>Balanced power, comfort and range for everyday city commuting.</p>
+
+                            <div class="catalogue-price">₹1,09,999</div>
+
+                            <div class="detail-specs">
+                                <div><strong>140 km</strong><span>Range</span></div>
+                                <div><strong>3.2 kWh</strong><span>Battery</span></div>
+                                <div><strong>75 km/h</strong><span>Top Speed</span></div>
+                                <div><strong>4.5 hrs</strong><span>Charging</span></div>
+                            </div>
+
+                            <button class="card-btn details-btn"
+                                data-name="Liana Volt X"
+                                data-price="₹1,09,999"
+                                data-range="140 km"
+                                data-battery="3.2 kWh"
+                                data-speed="75 km/h"
+                                data-charge="4.5 hours">
+                                View Details
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="catalogue-card reveal" data-category="premium">
+                        <div class="catalogue-image">
+                            <span class="scooter-badge">New</span>
+                            <img src="https://images.unsplash.com/photo-1601047551445-2c8f2f1f77e5?auto=format&fit=crop&w=1000&q=85" alt="Liana Aero S">
+                        </div>
+
+                        <div class="catalogue-info">
+                            <span class="scooter-category">URBAN PREMIUM</span>
+                            <h3>Liana Aero S</h3>
+                            <p>A stylish premium scooter created for comfortable urban mobility.</p>
+
+                            <div class="catalogue-price">₹1,24,999</div>
+
+                            <div class="detail-specs">
+                                <div><strong>150 km</strong><span>Range</span></div>
+                                <div><strong>3.8 kWh</strong><span>Battery</span></div>
+                                <div><strong>80 km/h</strong><span>Top Speed</span></div>
+                                <div><strong>5 hrs</strong><span>Charging</span></div>
+                            </div>
+
+                            <button class="card-btn details-btn"
+                                data-name="Liana Aero S"
+                                data-price="₹1,24,999"
+                                data-range="150 km"
+                                data-battery="3.8 kWh"
+                                data-speed="80 km/h"
+                                data-charge="5 hours">
+                                View Details
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="catalogue-card reveal" data-category="city">
+                        <div class="catalogue-image">
+                            <span class="scooter-badge">Best Value</span>
+                            <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=1000&q=85" alt="Liana Urban E2">
+                        </div>
+
+                        <div class="catalogue-info">
+                            <span class="scooter-category">EVERYDAY COMMUTE</span>
+                            <h3>Liana Urban E2</h3>
+                            <p>Simple, efficient and economical electric mobility for daily rides.</p>
+
+                            <div class="catalogue-price">₹89,999</div>
+
+                            <div class="detail-specs">
+                                <div><strong>120 km</strong><span>Range</span></div>
+                                <div><strong>2.8 kWh</strong><span>Battery</span></div>
+                                <div><strong>65 km/h</strong><span>Top Speed</span></div>
+                                <div><strong>4 hrs</strong><span>Charging</span></div>
+                            </div>
+
+                            <button class="card-btn details-btn"
+                                data-name="Liana Urban E2"
+                                data-price="₹89,999"
+                                data-range="120 km"
+                                data-battery="2.8 kWh"
+                                data-speed="65 km/h"
+                                data-charge="4 hours">
+                                View Details
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="catalogue-card reveal" data-category="premium">
+                        <div class="catalogue-image">
+                            <span class="scooter-badge">Long Range</span>
+                            <img src="https://images.unsplash.com/photo-1558981359-219d6364c9c8?auto=format&fit=crop&w=1000&q=85" alt="Liana Max Pro">
+                        </div>
+
+                        <div class="catalogue-info">
+                            <span class="scooter-category">LONG RANGE</span>
+                            <h3>Liana Max Pro</h3>
+                            <p>Extended range and powerful performance for riders who go further.</p>
+
+                            <div class="catalogue-price">₹1,39,999</div>
+
+                            <div class="detail-specs">
+                                <div><strong>180 km</strong><span>Range</span></div>
+                                <div><strong>4.5 kWh</strong><span>Battery</span></div>
+                                <div><strong>85 km/h</strong><span>Top Speed</span></div>
+                                <div><strong>5.5 hrs</strong><span>Charging</span></div>
+                            </div>
+
+                            <button class="card-btn details-btn"
+                                data-name="Liana Max Pro"
+                                data-price="₹1,39,999"
+                                data-range="180 km"
+                                data-battery="4.5 kWh"
+                                data-speed="85 km/h"
+                                data-charge="5.5 hours">
+                                View Details
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="catalogue-card reveal" data-category="sport">
+                        <div class="catalogue-image">
+                            <span class="scooter-badge">Sport</span>
+                            <img src="https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=1000&q=85" alt="Liana Sprint GT">
+                        </div>
+
+                        <div class="catalogue-info">
+                            <span class="scooter-category">SPORT EDITION</span>
+                            <h3>Liana Sprint GT</h3>
+                            <p>Sport-inspired styling with responsive acceleration and exciting performance.</p>
+
+                            <div class="catalogue-price">₹1,29,999</div>
+
+                            <div class="detail-specs">
+                                <div><strong>145 km</strong><span>Range</span></div>
+                                <div><strong>3.5 kWh</strong><span>Battery</span></div>
+                                <div><strong>90 km/h</strong><span>Top Speed</span></div>
+                                <div><strong>4.5 hrs</strong><span>Charging</span></div>
+                            </div>
+
+                            <button class="card-btn details-btn"
+                                data-name="Liana Sprint GT"
+                                data-price="₹1,29,999"
+                                data-range="145 km"
+                                data-battery="3.5 kWh"
+                                data-speed="90 km/h"
+                                data-charge="4.5 hours">
+                                View Details
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="catalogue-card reveal" data-category="premium">
+                        <div class="catalogue-image">
+                            <span class="scooter-badge">Premium</span>
+                            <img src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?auto=format&fit=crop&w=1000&q=85" alt="Liana Neo Prime">
+                        </div>
+
+                        <div class="catalogue-info">
+                            <span class="scooter-category">PREMIUM MOBILITY</span>
+                            <h3>Liana Neo Prime</h3>
+                            <p>Premium comfort and technology for riders who expect more.</p>
+
+                            <div class="catalogue-price">₹1,49,999</div>
+
+                            <div class="detail-specs">
+                                <div><strong>160 km</strong><span>Range</span></div>
+                                <div><strong>4.1 kWh</strong><span>Battery</span></div>
+                                <div><strong>88 km/h</strong><span>Top Speed</span></div>
+                                <div><strong>5 hrs</strong><span>Charging</span></div>
+                            </div>
+
+                            <button class="card-btn details-btn"
+                                data-name="Liana Neo Prime"
+                                data-price="₹1,49,999"
+                                data-range="160 km"
+                                data-battery="4.1 kWh"
+                                data-speed="88 km/h"
+                                data-charge="5 hours">
+                                View Details
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Catalogue CTA -->
+        <section class="cta-section catalogue-cta">
+            <div class="container cta-inner reveal">
+                <div>
+                    <span class="section-tag light">NEED HELP CHOOSING?</span>
+                    <h2>Not sure which one fits you?</h2>
+                    <p>Our team can help you compare scooters based on your daily commute and budget.</p>
+                </div>
+
+                <a href="contact.html" class="btn btn-white">
+                    Get Expert Advice
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Details Modal -->
+    <div class="modal-overlay" id="detailsModal">
+        <div class="details-modal">
+            <button class="modal-close" id="modalClose" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <span class="section-tag">SCOOTER DETAILS</span>
+            <h2 id="modalName">Liana Volt X</h2>
+            <div class="modal-price" id="modalPrice">₹1,09,999</div>
+
+            <div class="modal-spec-grid">
+                <div>
+                    <i class="fa-solid fa-road"></i>
+                    <span>Range</span>
+                    <strong id="modalRange">140 km</strong>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-battery-three-quarters"></i>
+                    <span>Battery</span>
+                    <strong id="modalBattery">3.2 kWh</strong>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <span>Top Speed</span>
+                    <strong id="modalSpeed">75 km/h</strong>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-plug"></i>
+                    <span>Charging</span>
+                    <strong id="modalCharge">4.5 hours</strong>
+                </div>
+            </div>
+
+            <a href="contact.html" class="btn btn-primary modal-enquire">
+                Enquire About This Scooter
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-mark"><i class="fa-solid fa-bolt"></i></span>
+                    <span>Liana <strong>Solution</strong></span>
+                </a>
+
+                <p>
+                    Premium electric mobility for people who want to
+                    move smarter, cleaner and better.
+                </p>
+
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="scooters.html">Our Scooters</a>
+                <a href="index.html#why-us">Why Choose Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Our Scooters</h4>
+                <a href="contact.html?scooter=Liana%20Volt%20X">Volt X</a>
+                <a href="contact.html?scooter=Liana%20Aero%20S">Aero S</a>
+                <a href="contact.html?scooter=Liana%20Max%20Pro">Max Pro</a>
+                <a href="contact.html?scooter=Liana%20Neo%20Prime">Neo Prime</a>
+            </div>
+
+            <div class="footer-column contact-column">
+                <h4>Get In Touch</h4>
+                <a href="tel:+919876543210"><i class="fa-solid fa-phone"></i> +91 98765 43210</a>
+                <a href="mailto:hello@lianasolution.com"><i class="fa-solid fa-envelope"></i> hello@lianasolution.com</a>
+                <span><i class="fa-solid fa-location-dot"></i> India</span>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© 2026 Liana Solution. All rights reserved.</span>
+            <span>Electric mobility for a better tomorrow.</span>
+        </div>
+    </footer>
+
+    <button class="back-top" id="backTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://kit.fontawesome.com/a2e0e6ad9c.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
